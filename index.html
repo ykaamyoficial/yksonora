@@ -14,9 +14,11 @@
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <div class="progresso" aria-hidden="true"><span></span></div>
 
   <header class="topo">
     <div class="largura topo-linha">
@@ -26,7 +28,8 @@
       </a>
       <nav aria-label="Seções">
         <a href="#recursos">Recursos</a>
-        <a href="#instalar">Como instalar</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#instalar">Instalar</a>
         <a href="#perguntas">Perguntas</a>
         <a class="botao botao-pequeno" href="https://github.com/ykaamyoficial/YkSoundpad-releases/releases/latest" data-baixar>Baixar</a>
       </nav>
@@ -34,127 +37,210 @@
   </header>
 
   <main id="conteudo">
-    <section class="heroi">
-      <div class="aurora" aria-hidden="true"></div>
-      <div class="largura heroi-grade">
-        <div class="heroi-texto">
-          <p class="selo">Grátis · Windows 10 e 11</p>
-          <h1>Música de fundo no culto, <span class="degrade">sem sair do slide.</span></h1>
-          <p class="lead">O YkSonora toca fundos musicais e vinhetas com um clique ou uma tecla, por cima do PowerPoint, do Holyrics ou do OBS. Entra suave, sai suave, e ninguém apaga nada sem querer no meio do culto.</p>
-          <div class="acoes">
-            <a class="botao" href="https://github.com/ykaamyoficial/YkSoundpad-releases/releases/latest" data-baixar>
-              <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4l3.3 3.3V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg>
-              Baixar para Windows
-            </a>
-            <a class="botao botao-fantasma" href="#recursos">Ver como funciona</a>
-          </div>
-          <p class="detalhe" data-versao>Instalador para Windows 10 e 11 (64 bits).</p>
+    <!-- Abertura: a tela comeca inclinada e se endireita com a rolagem -->
+    <section class="heroi" data-heroi>
+      <div class="aurora" aria-hidden="true">
+        <span class="luz luz-1"></span><span class="luz luz-2"></span><span class="luz luz-3"></span>
+      </div>
+      <div class="grade-fundo" aria-hidden="true"></div>
+      <div class="largura heroi-texto">
+        <p class="selo entra" style="--i:0"><span class="ponto"></span>Grátis · Windows 10 e 11</p>
+        <h1 class="entra" style="--i:1">Música de fundo no culto,<br><span class="degrade">sem sair do slide.</span></h1>
+        <p class="lead entra" style="--i:2">O YkSonora toca fundos musicais e vinhetas com um clique ou uma tecla, por cima do PowerPoint, do Holyrics ou do OBS. Entra suave, sai suave, e ninguém apaga nada sem querer no meio do culto.</p>
+        <div class="acoes entra" style="--i:3">
+          <a class="botao botao-brilho" href="https://github.com/ykaamyoficial/YkSoundpad-releases/releases/latest" data-baixar>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4l3.3 3.3V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg>
+            Baixar para Windows
+          </a>
+          <a class="botao botao-fantasma" href="#como-funciona">Ver como funciona</a>
         </div>
-        <figure class="heroi-tela">
-          <img src="assets/img/tocar.png" alt="Tela Tocar do YkSonora com seis fundos musicais e um tocando" width="1440" height="900">
-          <img class="heroi-barra" src="assets/img/barra-flutuante.png" alt="Barra flutuante com os fundos, por cima de outros programas" width="659" height="43" loading="lazy">
+        <p class="detalhe entra" style="--i:4" data-versao>Instalador para Windows 10 e 11 (64 bits).</p>
+      </div>
+      <div class="palco largura">
+        <figure class="heroi-tela" data-inclina>
+          <img src="assets/img/tocar.png" alt="Tela Tocar do YkSonora com seis fundos musicais e um tocando" width="1440" height="900" fetchpriority="high">
+          <div class="reflexo" aria-hidden="true"></div>
         </figure>
+        <img class="heroi-barra" data-barra src="assets/img/barra-flutuante.png" alt="Barra flutuante com os fundos, por cima de outros programas" width="659" height="43">
+      </div>
+    </section>
+
+    <!-- Faixa de numeros -->
+    <section class="faixa" aria-label="Em números">
+      <div class="largura faixa-grade">
+        <div class="revelar"><strong data-conta="10">10</strong><span>fundos prontos para tocar</span></div>
+        <div class="revelar"><strong data-conta="1">1</strong><span>tecla para parar tudo</span></div>
+        <div class="revelar"><strong data-conta="0">0</strong><span>anúncios</span></div>
+        <div class="revelar"><strong>R$&nbsp;<span data-conta="0">0</span></strong><span>de mensalidade</span></div>
       </div>
     </section>
 
     <section id="recursos" class="secao largura">
-      <h2>Feito para quem opera o som ao vivo</h2>
-      <p class="secao-sub">Tudo o que você precisa durante o culto, e nada que atrapalhe.</p>
-      <ul class="recursos">
-        <li>
+      <p class="sobre-titulo revelar">Recursos</p>
+      <h2 class="revelar">Feito para quem opera o som ao vivo</h2>
+      <p class="secao-sub revelar">Tudo o que você precisa durante o culto, e nada que atrapalhe.</p>
+      <ul class="recursos" data-holofote>
+        <li class="revelar">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="5" rx="2"/><path d="M6 13h12M6 17h8"/></svg>
           <h3>Barra flutuante sempre no topo</h3>
           <p>Os fundos ficam numa barra por cima dos slides. Um clique troca a música e o slide continua em primeiro plano. Encaixa em qualquer borda e em qualquer monitor.</p>
         </li>
-        <li>
+        <li class="revelar">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h.01M11 10h.01M15 10h.01M8 14h8"/></svg>
           <h3>Uma tecla para cada fundo</h3>
           <p>Atalhos que funcionam mesmo com o programa escondido. E uma tecla para parar tudo, com saída suave.</p>
         </li>
-        <li>
+        <li class="revelar">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18c4 0 5-12 9-12s5 12 9 12"/></svg>
           <h3>Entra suave, sai suave</h3>
           <p>Cada fundo tem seu volume, entrada e saída. Trocar de música não dá aquele corte seco no meio da oração.</p>
         </li>
-        <li>
+        <li class="revelar">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
           <h3>Modo Ao Vivo</h3>
           <p>Trava a edição durante o culto: tocar e parar continuam funcionando, mas ninguém apaga ou muda nada sem querer.</p>
         </li>
-        <li>
+        <li class="revelar">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>
           <h3>Biblioteca organizada</h3>
           <p>Arraste MP3, WAV, OGG ou FLAC para dentro e separe por categorias: fundos, vinhetas, ofertório, Santa Ceia.</p>
         </li>
-        <li>
+        <li class="revelar">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></svg>
           <h3>Sem internet, com atualização</h3>
           <p>Toca sem internet. Quando sai versão nova, ele avisa discretamente e você instala quando quiser, sem perder nada.</p>
         </li>
       </ul>
     </section>
 
-    <section class="secao largura" aria-labelledby="telas-titulo">
-      <h2 id="telas-titulo">Veja por dentro</h2>
-      <div class="galeria">
-        <figure><img src="assets/img/biblioteca.png" alt="Biblioteca com músicas separadas por categoria" width="1440" height="900" loading="lazy"><figcaption>Biblioteca por categorias</figcaption></figure>
-        <figure><img src="assets/img/ao-vivo.png" alt="Modo Ao Vivo ligado, com a edição travada" width="1440" height="900" loading="lazy"><figcaption>Modo Ao Vivo</figcaption></figure>
-        <figure><img src="assets/img/configuracoes.png" alt="Configurações do programa" width="1440" height="900" loading="lazy"><figcaption>Configurações</figcaption></figure>
-        <figure><img src="assets/img/tema-claro.png" alt="Tela Tocar no tema claro" width="1440" height="900" loading="lazy"><figcaption>Tema claro</figcaption></figure>
+    <!-- Como funciona: a tela fica parada e troca a cada passo -->
+    <section id="como-funciona" class="historia" data-historia>
+      <div class="largura historia-grade">
+        <div class="historia-passos">
+          <p class="sobre-titulo">Como funciona</p>
+          <h2>Do zero ao culto em quatro passos</h2>
+          <article class="passo-historia" data-passo="0">
+            <span class="numero">01</span>
+            <h3>Organize a Biblioteca</h3>
+            <p>Arraste suas músicas para dentro do programa e separe por categorias. Ele guarda uma cópia, então nada some se o arquivo original mudar de lugar.</p>
+          </article>
+          <article class="passo-historia" data-passo="1">
+            <span class="numero">02</span>
+            <h3>Monte os seus fundos</h3>
+            <p>Escolha até dez músicas para os fundos, cada uma com volume, entrada e saída suaves e uma tecla de atalho. Um clique toca, outro clique para.</p>
+          </article>
+          <article class="passo-historia" data-passo="2">
+            <span class="numero">03</span>
+            <h3>Toque por cima do slide</h3>
+            <p>Ligue a barra flutuante e ela fica por cima do PowerPoint, do Holyrics ou do OBS. Você troca a música sem tirar o slide da tela.</p>
+          </article>
+          <article class="passo-historia" data-passo="3">
+            <span class="numero">04</span>
+            <h3>Trave tudo no Modo Ao Vivo</h3>
+            <p>Na hora do culto, um botão trava a edição. Tocar e parar continuam funcionando; apagar ou mudar sem querer, não.</p>
+          </article>
+        </div>
+        <div class="historia-tela" aria-hidden="true">
+          <div class="moldura">
+            <img class="quadro ativo" data-quadro="0" src="assets/img/biblioteca.png" alt="" width="1440" height="900" loading="lazy">
+            <img class="quadro" data-quadro="1" src="assets/img/tocar.png" alt="" width="1440" height="900" loading="lazy">
+            <div class="quadro slide" data-quadro="2">
+              <img class="slide-barra" src="assets/img/barra-flutuante.png" alt="" width="659" height="43" loading="lazy">
+              <div class="slide-texto">
+                <span>Bem-vindos</span>
+                <strong>Culto de Celebração</strong>
+                <em>Domingo · 19h</em>
+              </div>
+            </div>
+            <img class="quadro" data-quadro="3" src="assets/img/ao-vivo.png" alt="" width="1440" height="900" loading="lazy">
+          </div>
+          <div class="historia-pontos"><span class="ativo"></span><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparador de tema -->
+    <section class="secao largura" aria-labelledby="tema-titulo">
+      <p class="sobre-titulo revelar">Do seu jeito</p>
+      <h2 id="tema-titulo" class="revelar">Escuro para a cabine, claro para o dia</h2>
+      <p class="secao-sub revelar">Arraste para comparar. A troca de tema é na hora, sem reiniciar.</p>
+      <div class="comparar revelar" data-comparar style="--corte:50%">
+        <img src="assets/img/tema-claro.png" alt="Tela Tocar no tema claro" width="1440" height="900" loading="lazy">
+        <div class="comparar-escuro"><img src="assets/img/tocar.png" alt="Tela Tocar no tema escuro" width="1440" height="900" loading="lazy"></div>
+        <div class="comparar-divisor" aria-hidden="true"><span></span></div>
+        <input class="comparar-controle" type="range" min="0" max="100" value="50" aria-label="Comparar tema escuro e tema claro">
       </div>
     </section>
 
     <section id="instalar" class="secao largura">
-      <h2>Como instalar</h2>
-      <ol class="passos">
-        <li>
+      <p class="sobre-titulo revelar">Instalar</p>
+      <h2 class="revelar">Pronto em três passos</h2>
+      <ol class="passos" data-linha>
+        <li class="revelar">
           <h3>Baixe o instalador</h3>
           <p>Clique em <a href="https://github.com/ykaamyoficial/YkSoundpad-releases/releases/latest" data-baixar>Baixar para Windows</a>. O arquivo tem cerca de 32 MB.</p>
         </li>
-        <li>
+        <li class="revelar">
           <h3>Abra e passe pelo aviso do Windows</h3>
           <p>Na primeira vez pode aparecer “O Windows protegeu o seu computador”. Clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>. O aviso aparece porque o programa ainda não tem um certificado pago da Microsoft.</p>
         </li>
-        <li>
+        <li class="revelar">
           <h3>Arraste suas músicas</h3>
           <p>Abra o YkSonora, arraste as músicas para a Biblioteca e coloque nos fundos. Antes do culto, use <strong>Testar antes de começar</strong> na tela Tocar.</p>
         </li>
       </ol>
-      <p class="nota">Instale fora do horário de culto. Atualizações chegam pelo próprio programa, e suas músicas e ajustes continuam como estavam.</p>
+      <p class="nota revelar">Instale fora do horário de culto. Atualizações chegam pelo próprio programa, e suas músicas e ajustes continuam como estavam.</p>
     </section>
 
     <section id="perguntas" class="secao largura">
-      <h2>Perguntas frequentes</h2>
+      <p class="sobre-titulo revelar">Dúvidas</p>
+      <h2 class="revelar">Perguntas frequentes</h2>
       <div class="perguntas">
-        <details>
+        <details class="revelar">
           <summary>É grátis mesmo?</summary>
-          <p>Sim, sem anúncio e sem versão paga. Se o programa ajudar a sua igreja e você quiser apoiar, a aba <strong>Apoiar</strong> dentro do programa mostra o Pix. É opcional.</p>
+          <div class="resposta"><p>Sim, sem anúncio e sem versão paga. Se o programa ajudar a sua igreja e você quiser apoiar, a aba <strong>Apoiar</strong> dentro do programa mostra o Pix. É opcional.</p></div>
         </details>
-        <details>
+        <details class="revelar">
           <summary>Precisa de internet?</summary>
-          <p>Não para tocar. A internet só é usada para avisar quando existe versão nova.</p>
+          <div class="resposta"><p>Não para tocar. A internet só é usada para avisar quando existe versão nova.</p></div>
         </details>
-        <details>
+        <details class="revelar">
           <summary>Funciona com a mesa de som?</summary>
-          <p>Sim. O som sai pela saída de áudio padrão do Windows, a mesma que você já liga na mesa.</p>
+          <div class="resposta"><p>Sim. O som sai pela saída de áudio padrão do Windows, a mesma que você já liga na mesa.</p></div>
         </details>
-        <details>
+        <details class="revelar">
           <summary>Funciona junto com PowerPoint, Holyrics ou OBS?</summary>
-          <p>Sim. A barra flutuante fica por cima deles e clicar nela não tira o foco do slide. Os atalhos também funcionam com outro programa na frente.</p>
+          <div class="resposta"><p>Sim. A barra flutuante fica por cima deles e clicar nela não tira o foco do slide. Os atalhos também funcionam com outro programa na frente.</p></div>
         </details>
-        <details>
+        <details class="revelar">
           <summary>Perco minhas músicas quando atualizar?</summary>
-          <p>Não. Músicas, fundos e ajustes ficam guardados à parte e passam de uma versão para outra.</p>
+          <div class="resposta"><p>Não. Músicas, fundos e ajustes ficam guardados à parte e passam de uma versão para outra.</p></div>
         </details>
-        <details>
+        <details class="revelar">
           <summary>Eu usava o YkSoundPad. É o mesmo programa?</summary>
-          <p>É. O YkSoundPad passou a se chamar YkSonora na versão 2.6.0. Quem já usa recebe como uma atualização normal, sem perder nada.</p>
+          <div class="resposta"><p>É. O YkSoundPad passou a se chamar YkSonora na versão 2.6.0. Quem já usa recebe como uma atualização normal, sem perder nada.</p></div>
         </details>
-        <details>
+        <details class="revelar">
           <summary>Tem para Mac ou celular?</summary>
-          <p>Por enquanto, só para Windows 10 e 11 (64 bits).</p>
+          <div class="resposta"><p>Por enquanto, só para Windows 10 e 11 (64 bits).</p></div>
         </details>
       </div>
     </section>
 
+    <section class="chamada largura revelar">
+      <div class="chamada-caixa">
+        <div class="aurora aurora-chamada" aria-hidden="true"><span class="luz luz-1"></span><span class="luz luz-2"></span></div>
+        <img src="assets/logo.svg" alt="" width="64" height="64">
+        <h2>Pronto para o próximo culto?</h2>
+        <p>Grátis, sem anúncio, para Windows 10 e 11.</p>
+        <a class="botao botao-brilho" href="https://github.com/ykaamyoficial/YkSoundpad-releases/releases/latest" data-baixar>Baixar o YkSonora</a>
+      </div>
+    </section>
+
     <section id="contato" class="secao largura contato">
-      <h2>Dúvida, problema ou sugestão?</h2>
-      <p class="secao-sub">Fale com a gente. Se for um problema, conte o que aconteceu e qual versão você usa.</p>
-      <div class="acoes">
+      <h2 class="revelar">Dúvida, problema ou sugestão?</h2>
+      <p class="secao-sub revelar">Fale com a gente. Se for um problema, conte o que aconteceu e qual versão você usa.</p>
+      <div class="acoes revelar">
         <a class="botao botao-fantasma" href="https://www.instagram.com/yksonora/" rel="noopener" target="_blank">Instagram @yksonora</a>
         <a class="botao botao-fantasma" href="mailto:yksonora@gmail.com">yksonora@gmail.com</a>
       </div>
